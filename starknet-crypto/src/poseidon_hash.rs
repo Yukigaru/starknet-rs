@@ -9,7 +9,7 @@ poseidon_consts!();
 /// A hasher for Starknet Poseidon hash.
 ///
 /// Using this hasher is the same as calling [poseidon_hash_many].
-#[derive(Debug, Default)]
+#[derive(Debug, Default, Clone)]
 pub struct PoseidonHasher {
     state: [FieldElement; 3],
     buffer: Option<FieldElement>,
